@@ -35,6 +35,7 @@ export const WETH = {
   "version": "1.0.0",
 ```
 
+## publish package
 ```
 npm login
 npm publish
