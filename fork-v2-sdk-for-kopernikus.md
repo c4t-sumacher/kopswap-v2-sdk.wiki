@@ -1,4 +1,4 @@
-## git clone
+## git clone Uniswap v2-sdk
 ```
 git clone https://github.com/Uniswap/v2-sdk.git
 git checkout 00a1eca9456d37c3d467f56e57a0496d1bf28e40
