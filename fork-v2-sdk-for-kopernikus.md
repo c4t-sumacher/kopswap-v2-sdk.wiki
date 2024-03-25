@@ -4,7 +4,7 @@ git clone https://github.com/Uniswap/v2-sdk.git
 git checkout 00a1eca9456d37c3d467f56e57a0496d1bf28e40
 ```
 
-## src/constants.ts
+## update src/constants.ts
 ```
 export enum ChainId {
   MAINNET = 1,
@@ -20,7 +20,7 @@ export const FACTORY_ADDRESS = '0x4CCdB441667a123F2f028c1F9Ef97Af663557d00'
 export const INIT_CODE_HASH = '0xe5a230defdb76823c087df060b499c76e815d5c9a38ab0ff2e484886de8585d5'
 
 ```
-## src/entities/token.ts
+## update src/entities/token.ts
 ```
 export const WETH = {
 
@@ -28,7 +28,7 @@ export const WETH = {
 
 ```
 
-## package.json
+## update package.json
 ```
   "name": "kopernikusswap-sdk",
   "license": "MIT",
